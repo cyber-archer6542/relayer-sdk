@@ -1,8 +1,9 @@
 {
   "compilerOptions": {
+    "noEmit": false,
     "rootDir": "src",
-    "outDir": "build",
-    "declaration": true,
+    "outDir": "bundle",
+    "declaration": false,
     "target": "ES5",
     "lib": ["es5", "DOM"],
     "module": "commonjs",
